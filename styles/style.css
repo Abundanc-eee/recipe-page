@@ -1,0 +1,88 @@
+*{
+    box-sizing:border-box;
+    padding:0;
+    margin:0;
+}
+
+body{
+    background-color: hsl(30, 18%, 87%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Outfit', "sans-serif";
+    font-size: 16px;
+    font-weight: 400;
+    /* margin: 100px; */
+    /* padding: 100px; */
+}
+
+.container{
+    margin: 50px 350px;
+    padding: 30px;
+    width: 100%;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 15px;
+}
+
+img{
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+h1, .para{
+    margin-bottom: 30px;
+}
+
+.preparation{
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 10px;
+    padding: 20px;
+    gap: 10px;
+}
+
+h3{
+    color: hsl(332, 51%, 32%);
+    margin-bottom: 10px;
+}
+
+.mins{
+    padding: 10px;
+}
+.list::marker{
+    color: hsl(332, 51%, 32%);
+ }
+
+ h2{
+    color: hsl(14, 45%, 36%);
+    padding: 20px 0px;
+ }
+
+.ing::marker,
+.inst::marker{
+    color:hsl(14, 45%, 36%);
+}
+.ingre li, .min li, .instruc li, p{
+    margin-bottom: 10px;
+}
+
+
+hr{
+    color: hsl(30, 18%, 87%);
+}
+.rows{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0px;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.rows:last-child{
+    border-bottom: none;
+}
+
+.gram{
+    color: hsl(14, 45%, 36%);
+    font-weight: 700;
+    padding-right: 150px;
+}
